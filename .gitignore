@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+
+node_modules/
+logs/
+runtime/
+__pycache__/
+*.pyc
+*.log
+
+.DS_Store
+Thumbs.db
+
