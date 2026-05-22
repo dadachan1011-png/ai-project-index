@@ -1,26 +1,35 @@
 projects:
-  - name: 技能 + MCP 控制台共享版
+  - name: Skill + MCP 控制台共享版
     category: AI 基建
     repo: https://github.com/dadachan1011-png/skill-mcp-console-share
     status: published
     summary: AI skill 与 MCP 资产盘点、风险提示、白名单治理、只读分享版设计。
     share_boundary: mock data only; no local Codex, MCP, credential, or runtime access.
+
+  - name: OT Channel Template
+    category: AI 基建
+    repo: https://github.com/dadachan1011-png/ot-channel-template
+    status: published
+    summary: 钉钉/Lark 本地 Agent 通道、任务分流框架、BI 查询工具、分层 memory 模板。
+    share_boundary: template only; no personal persona, live memory, chat logs, credentials, DingTalk ids, local runtime state, or company BI snapshots.
+
   - name: 经营分析平台
     category: 业务分析
     repo: TBD
     status: planned
     summary: 业务模块化分析、报告生成、指标治理。
     share_boundary: pending sanitization.
+
   - name: 业务知识库流水线
     category: 业务分析
     repo: TBD
     status: planned
     summary: 飞书/资料沉淀、知识抽取、主题沉淀。
     share_boundary: pending sanitization.
+
   - name: Prompt 与工作流案例库
     category: 方法论与工作流
     repo: TBD
     status: planned
     summary: 分析提示词、协作流程、复盘模板。
     share_boundary: pending sanitization.
-
